@@ -458,7 +458,7 @@ window.characterSettings = [
     "images": [
       {
         "id": "scene",
-        "src": "人物图集/唐尧/scene-wide-v2.webp",
+        "src": "人物图集/唐尧/scene-wide-v3.webp",
         "width": 1664,
         "height": 936,
         "label": "成城礼报骨",
