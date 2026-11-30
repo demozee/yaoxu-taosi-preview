@@ -270,11 +270,11 @@ window.characterSettings = [
     "images": [
       {
         "id": "scene",
-        "src": "人物图集/庭坚/scene-wide.webp",
+        "src": "人物图集/庭坚/scene-wide-v2.webp",
         "width": 1664,
         "height": 936,
-        "label": "新牌系旧名图",
-        "alt": "庭坚在石峁北垣门前蹲身，将骨珠系在木牌背面"
+        "label": "工棚系旧名",
+        "alt": "北工区拆除旧棚时，庭坚单膝着地，把刻着孩子旧名的半枚骨珠系回新木牌背面"
       },
       {
         "id": "portrait",
@@ -350,7 +350,7 @@ window.characterSettings = [
       },
       {
         "title": "场景与原文",
-        "text": "场景取第十二章《一百二十七个名字》。石峁叠砌墙垣和用玉遗存可参照材质、工艺与场景尺度。",
+        "text": "第十二章《一百二十七个名字》。北工区正在拆旧棚、换新牌。庭坚从泥里拾起孩子的骨珠，用新绳系到木牌背面，让孩子留住自己的旧名。",
         "label": "皇城台发掘资料",
         "href": "https://atics.shu.edu.cn/info/1005/1763.htm"
       }
@@ -364,11 +364,11 @@ window.characterSettings = [
     "images": [
       {
         "id": "scene",
-        "src": "人物图集/咸/scene-wide.webp",
+        "src": "人物图集/咸/scene-wide-v2.webp",
         "width": 1664,
         "height": 936,
-        "label": "南支声管台图",
-        "alt": "咸站在石峁南支石砌声管台内，将焦边布收在身前"
+        "label": "工棚分水",
+        "alt": "咸在藏工区的公共取水处，用短柄木勺把水倒进孩子捧着的粗陶碗"
       },
       {
         "id": "portrait",
@@ -444,7 +444,7 @@ window.characterSettings = [
       },
       {
         "title": "场景与原文",
-        "text": "场景取第三十九章《城不能替人死》。声管、门筹和油布依故事设计，陶口和骨器可参照出土器物。",
+        "text": "第二十八章《八元仓图》写咸在藏工区分水，问话时停下木勺。分水处的棚架和递碗动作按这个片段设计。",
         "label": "皇城台发掘资料",
         "href": "https://atics.shu.edu.cn/info/1005/1763.htm"
       }
@@ -458,11 +458,11 @@ window.characterSettings = [
     "images": [
       {
         "id": "scene",
-        "src": "人物图集/唐尧/scene-wide.webp",
+        "src": "人物图集/唐尧/scene-wide-v2.webp",
         "width": 1664,
         "height": 936,
-        "label": "祭台按瓮图",
-        "alt": "唐尧穿旧王服，在石峁成城礼石台上按住灰陶骨瓮的平盖"
+        "label": "成城礼报骨",
+        "alt": "成城礼上，穿旧王服的唐尧按住第二只骨瓮，转身向在场的人说出瓮中骨头的来历"
       },
       {
         "id": "portrait",
@@ -538,7 +538,7 @@ window.characterSettings = [
       },
       {
         "title": "场景与原文",
-        "text": "第三十六章《一万人的同一日》。成城礼的骨瓮按石峁直口圜底瓮取形，平盖与承托草圈用于这一场戏。",
+        "text": "第三十六章《一万人的同一日》。七只骨瓮被抬上祭台，唐尧穿旧王服，走到第二只瓮旁，按瓮说出这些骨头的来处。瓮形参考石峁素陶，摆放与台面为场景设计。",
         "label": "陶寺与石峁分期陶器及器形图",
         "href": "https://www.sohu.com/a/419927955_526303"
       }
@@ -646,11 +646,11 @@ window.characterSettings = [
     "images": [
       {
         "id": "scene",
-        "src": "人物图集/舜/scene-wide.webp",
+        "src": "人物图集/舜/scene-wide-v2.webp",
         "width": 1664,
         "height": 936,
-        "label": "廊下验陶图",
-        "alt": "舜蹲在石峁廊下，将两片素陶片分开敲验"
+        "label": "历山验土",
+        "alt": "舜在历山田垄间弯腰察看一块带旧根的湿土，身后是开阔的耕地"
       },
       {
         "id": "portrait",
@@ -726,7 +726,7 @@ window.characterSettings = [
       },
       {
         "title": "场景与原文",
-        "text": "场景取第二十章《负夏五证》。《史记·五帝本纪》记载他曾在历山、雷泽、河滨、寿丘和负夏活动。",
+        "text": "第二十章《负夏五证》回述舜在历山耕作，往不服水的土里掺腐叶与河泥，记下哪一块先出苗。画面据此表现他在田里察看带旧根的土块。",
         "label": "《史记·五帝本纪》",
         "href": "https://www.shidianguji.com/zh/book/SK0698/chapter/1l9z5rmd3nehw"
       }
