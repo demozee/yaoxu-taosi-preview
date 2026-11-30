@@ -784,6 +784,29 @@ button.photo { cursor: zoom-in; }
 .gallery.single-image { grid-template-columns: minmax(0, 1fr); }
 .gallery .photo img { inset: 0; width: 100%; transform: none; }
 
+.gallery:has(> [data-image-kind="bust"]):has(> [data-image-kind="scene"]):has(> [data-image-kind="portrait"]) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: minmax(0, 57fr) minmax(0, 43fr);
+}
+.gallery:has(> [data-image-kind="bust"]):has(> [data-image-kind="scene"]):has(> [data-image-kind="portrait"]) > [data-image-kind="scene"] {
+  grid-area: 1 / 1 / 2 / -1;
+}
+.gallery [data-image-kind="scene"] .photo img {
+  object-fit: cover;
+  object-position: center 25%;
+}
+.character-image-caption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 15px clamp(9px, 1.1cqi, 20px) clamp(6px, .7cqi, 12px);
+  background: linear-gradient(transparent, rgb(0 0 0 / .72));
+  color: var(--ink);
+  font-size: clamp(.75rem, 1cqi, .9375rem);
+  line-height: 1.4;
+  text-align: left;
+  pointer-events: none;
+}
+
 @container book (min-width: 1089px) {
   .prop-gallery { grid-template-columns: repeat(var(--prop-count, 5), minmax(0, 1fr)); }
 }

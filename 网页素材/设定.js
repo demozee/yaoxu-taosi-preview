@@ -300,9 +300,17 @@ function addCharacter(data) {
   character.querySelector('.role').textContent = data.role;
   character.querySelector('.bio').textContent = data.bio;
   const gallery = character.querySelector('.gallery');
+  const hasBust = data.images.some(photo => photo.id === 'bust');
   for (const photo of data.images) {
     const figure = makeElement('figure');
-    figure.append(createPhoto(photo, data.id + '-' + photo.id, photo.label));
+    const button = createPhoto(photo, data.id + '-' + photo.id, photo.label);
+    if (hasBust) {
+      figure.dataset.imageKind = photo.id;
+      const caption = makeElement('span', photo.caption ?? photo.label, 'character-image-caption');
+      caption.setAttribute('aria-hidden', 'true');
+      button.append(caption);
+    }
+    figure.append(button);
     gallery.append(figure);
   }
   gallery.classList.toggle('single-image', data.images.length === 1);
@@ -342,7 +350,8 @@ for (const character of characters) {
   for (const pose of poses) {
     extras.append(createPhoto(pose, character.id + '-' + pose.id, pose.label));
   }
-  gallery.insertBefore(extras, gallery.children[1] ?? null);
+  const portrait = gallery.querySelector('[data-image-kind="portrait"]') ?? gallery.firstElementChild;
+  gallery.insertBefore(extras, portrait?.nextElementSibling ?? null);
 }
 
 function updatePropNavigation(gallery) {
@@ -468,7 +477,7 @@ async function showViewerPhoto(photo) {
   viewerCanvas.replaceChildren(image);
   viewerZoom.hidden = false;
   setViewerZoom(1);
-  if (photo.dataset.coverRoute) {
+  if (!viewerSceneTitle.hidden) {
     const label = photo.getAttribute('aria-label').replace(/^放大/, '');
     viewerSceneTitle.textContent = label + (photo.hasAttribute('data-panorama') ? ' · 全景' : '');
   }
@@ -533,7 +542,7 @@ function displayLocation() {
   }
   pageHeader.hidden = !character || Boolean(photo);
   imageViewer.hidden = !photo;
-  viewerSceneTitle.hidden = page !== cover || !photo;
+  viewerSceneTitle.hidden = !photo || (page !== cover && !photo.closest('.gallery')?.querySelector('[data-image-kind]'));
 
   if (photo) {
     if (photo !== previousPhoto) {

@@ -269,20 +269,29 @@ window.characterSettings = [
     "bio": "庭坚熟悉玉墙、暗门和工牌。孩子的手被踩后，他弯下身，把写着旧名的骨珠系回新牌的背面。",
     "images": [
       {
+        "id": "scene",
+        "src": "人物图集/庭坚/scene-wide.webp",
+        "width": 1664,
+        "height": 936,
+        "label": "新牌系旧名图",
+        "alt": "庭坚在石峁北垣门前蹲身，将骨珠系在木牌背面"
+      },
+      {
         "id": "portrait",
-        "src": "人物图集/庭坚/portrait.png",
+        "src": "人物图集/庭坚/portrait-v2.webp",
         "width": 1024,
         "height": 1536,
         "label": "全身定妆图",
-        "alt": "庭坚的黑底全身定妆图"
+        "alt": "庭坚的黑底全身定妆图",
+        "caption": "全身定妆"
       },
       {
-        "id": "scene",
-        "src": "人物图集/庭坚/scene.png",
-        "width": 1024,
-        "height": 1536,
-        "label": "新牌系旧名图",
-        "alt": "庭坚蹲在石峁工区门槛旁，为孩子把旧名骨珠系回木牌"
+        "id": "bust",
+        "src": "人物图集/庭坚/bust.webp",
+        "width": 1122,
+        "height": 1402,
+        "label": "半身像",
+        "alt": "庭坚的黑底半身像"
       }
     ],
     "props": [
@@ -354,20 +363,29 @@ window.characterSettings = [
     "bio": "咸能仿男声，也熟悉声管的走向。他给孩子分水，却也用同一套传声系统发布假令，把人逼到出口前。",
     "images": [
       {
+        "id": "scene",
+        "src": "人物图集/咸/scene-wide.webp",
+        "width": 1664,
+        "height": 936,
+        "label": "南支声管台图",
+        "alt": "咸站在石峁南支石砌声管台内，将焦边布收在身前"
+      },
+      {
         "id": "portrait",
-        "src": "人物图集/咸/portrait.png",
+        "src": "人物图集/咸/portrait-v2.webp",
         "width": 1024,
         "height": 1536,
         "label": "全身定妆图",
-        "alt": "咸的黑底全身定妆图"
+        "alt": "咸的黑底全身定妆图",
+        "caption": "全身定妆"
       },
       {
-        "id": "scene",
-        "src": "人物图集/咸/scene.png",
-        "width": 1024,
-        "height": 1536,
-        "label": "南支声管台图",
-        "alt": "咸在石砌声管台回身伸手去拿焦边油布，陶管口有薄烟，左侧出口外是黄水"
+        "id": "bust",
+        "src": "人物图集/咸/bust.webp",
+        "width": 1122,
+        "height": 1402,
+        "label": "半身像",
+        "alt": "咸的黑底半身像"
       }
     ],
     "props": [
@@ -439,20 +457,29 @@ window.characterSettings = [
     "bio": "唐是部姓，尧是封号。唐尧曾为诸部造出一个共同的先祖，后来亲手按住骨瓮，说出那些骨头真正的来处。",
     "images": [
       {
+        "id": "scene",
+        "src": "人物图集/唐尧/scene-wide.webp",
+        "width": 1664,
+        "height": 936,
+        "label": "祭台按瓮图",
+        "alt": "唐尧穿旧王服，在石峁成城礼石台上按住灰陶骨瓮的平盖"
+      },
+      {
         "id": "portrait",
-        "src": "人物图集/唐尧/portrait.png",
+        "src": "人物图集/唐尧/portrait-v2.webp",
         "width": 1024,
         "height": 1536,
         "label": "全身定妆图",
-        "alt": "唐尧的黑底全身定妆图"
+        "alt": "唐尧的黑底全身定妆图",
+        "caption": "全身定妆"
       },
       {
-        "id": "scene",
-        "src": "人物图集/唐尧/scene.png",
-        "width": 1024,
-        "height": 1536,
-        "label": "祭台按瓮图",
-        "alt": "唐尧穿旧王服，在石峁成城礼上按住一只灰陶骨瓮"
+        "id": "bust",
+        "src": "人物图集/唐尧/bust.webp",
+        "width": 1122,
+        "height": 1402,
+        "label": "半身像",
+        "alt": "唐尧的黑底半身像"
       }
     ],
     "props": [
@@ -524,20 +551,29 @@ window.characterSettings = [
     "bio": "隗王在王门内用鹰骨哨唤起相继的回声。成城礼上，他换下羽冠，把石峁人面与陶寺盘龙佩在胸前。",
     "images": [
       {
+        "id": "scene",
+        "src": "人物图集/隗王/scene-wide.webp",
+        "width": 1664,
+        "height": 936,
+        "label": "成城登台图",
+        "alt": "隗王在石峁皇城台前站定，胸前佩戴一枚小型镂空玉佩"
+      },
+      {
         "id": "portrait",
-        "src": "人物图集/隗王/portrait.png",
+        "src": "人物图集/隗王/portrait-v2.webp",
         "width": 1024,
         "height": 1536,
         "label": "全身定妆图",
-        "alt": "隗王的黑底全身定妆图"
+        "alt": "隗王的黑底全身定妆图",
+        "caption": "全身定妆"
       },
       {
-        "id": "scene",
-        "src": "人物图集/隗王/scene.png",
-        "width": 1024,
-        "height": 1536,
-        "label": "成城登台图",
-        "alt": "隗王在皇城台成城礼上佩戴旧玉，身后放着黑漆谱匣"
+        "id": "bust",
+        "src": "人物图集/隗王/bust.webp",
+        "width": 1122,
+        "height": 1402,
+        "label": "半身像",
+        "alt": "隗王的黑底半身像"
       }
     ],
     "props": [
@@ -609,20 +645,29 @@ window.characterSettings = [
     "bio": "舜走过农田、窑场和货路。他把土、网、陶片、木器和货记带到众人面前，也要交代自己割去的那一笔。",
     "images": [
       {
+        "id": "scene",
+        "src": "人物图集/舜/scene-wide.webp",
+        "width": 1664,
+        "height": 936,
+        "label": "廊下验陶图",
+        "alt": "舜蹲在石峁廊下，将两片素陶片分开敲验"
+      },
+      {
         "id": "portrait",
-        "src": "人物图集/舜/portrait.png",
+        "src": "人物图集/舜/portrait-v2.webp",
         "width": 1024,
         "height": 1536,
         "label": "全身定妆图",
-        "alt": "舜的黑底全身定妆图"
+        "alt": "舜的黑底全身定妆图",
+        "caption": "全身定妆"
       },
       {
-        "id": "scene",
-        "src": "人物图集/舜/scene.png",
-        "width": 1024,
-        "height": 1536,
-        "label": "廊下验陶图",
-        "alt": "舜蹲在皇城台廊下的五筐证物旁，递出两块待敲验的陶片"
+        "id": "bust",
+        "src": "人物图集/舜/bust.webp",
+        "width": 1122,
+        "height": 1402,
+        "label": "半身像",
+        "alt": "舜的黑底半身像"
       }
     ],
     "props": [
@@ -765,7 +810,7 @@ window.characterPoses = {
   "tingjian": [
     {
       "id": "pose-1",
-      "src": "人物图集/庭坚/pose-1.png",
+      "src": "人物图集/庭坚/pose-1-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "半跪系牌",
@@ -773,7 +818,7 @@ window.characterPoses = {
     },
     {
       "id": "pose-2",
-      "src": "人物图集/庭坚/pose-2.png",
+      "src": "人物图集/庭坚/pose-2-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "水门伤后",
@@ -783,7 +828,7 @@ window.characterPoses = {
   "xian": [
     {
       "id": "pose-1",
-      "src": "人物图集/咸/pose-1.png",
+      "src": "人物图集/咸/pose-1-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "俯身递水",
@@ -791,7 +836,7 @@ window.characterPoses = {
     },
     {
       "id": "pose-2",
-      "src": "人物图集/咸/pose-2.png",
+      "src": "人物图集/咸/pose-2-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "火后护布",
@@ -801,7 +846,7 @@ window.characterPoses = {
   "tangyao": [
     {
       "id": "pose-1",
-      "src": "人物图集/唐尧/pose-1.png",
+      "src": "人物图集/唐尧/pose-1-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "登台授时",
@@ -809,7 +854,7 @@ window.characterPoses = {
     },
     {
       "id": "pose-2",
-      "src": "人物图集/唐尧/pose-2.png",
+      "src": "人物图集/唐尧/pose-2-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "落水后王服",
@@ -819,7 +864,7 @@ window.characterPoses = {
   "kuiwang": [
     {
       "id": "pose-1",
-      "src": "人物图集/隗王/pose-1.png",
+      "src": "人物图集/隗王/pose-1-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "成城礼旧佩",
@@ -827,7 +872,7 @@ window.characterPoses = {
     },
     {
       "id": "pose-2",
-      "src": "人物图集/隗王/pose-2-v2.png",
+      "src": "人物图集/隗王/pose-2-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "水门系索",
@@ -837,7 +882,7 @@ window.characterPoses = {
   "shun": [
     {
       "id": "pose-1",
-      "src": "人物图集/舜/pose-1.png",
+      "src": "人物图集/舜/pose-1-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "蹲身验片",
@@ -845,7 +890,7 @@ window.characterPoses = {
     },
     {
       "id": "pose-2",
-      "src": "人物图集/舜/pose-2.png",
+      "src": "人物图集/舜/pose-2-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "整衣立誓",
