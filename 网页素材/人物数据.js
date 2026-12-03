@@ -579,7 +579,7 @@ window.characterSettings = [
     "images": [
       {
         "id": "scene",
-        "src": "人物图集/隗王/scene-wide-v2.webp",
+        "src": "人物图集/隗王/scene-wide-v3.webp",
         "width": 1664,
         "height": 936,
         "label": "成城登台图",
