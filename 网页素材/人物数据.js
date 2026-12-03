@@ -109,11 +109,11 @@ window.characterSettings = [
     "images": [
       {
         "id": "scene",
-        "src": "人物图集/夔/scene-wide-v2.webp",
+        "src": "人物图集/夔/scene-wide-v3.webp",
         "width": 1664,
         "height": 936,
         "label": "错节传歌",
-        "alt": "夜里夔在侧歌房靠近接声陶管低声唱出半段历歌，手边是旧土鼓。"
+        "alt": "夜里夔坐在歌房的土墙旁，一手扶着旧土鼓，低声唱出半段历歌。"
       },
       {
         "id": "portrait",
@@ -189,7 +189,7 @@ window.characterSettings = [
       },
       {
         "title": "场景与原文",
-        "text": "第二十四章《夔的第二首歌》。夜里夔与厝各唱半段，错节合起来成了路径。夔一侧的歌房与接声陶管是美术设定。",
+        "text": "第二十四章《夔的第二首歌》。夜里夔与厝各唱半段，错节合起来成了路径。画面取夔扶着旧土鼓低声唱歌的一刻。",
         "label": "陶寺遗址与礼乐器",
         "href": "https://paper.people.com.cn/rmrbwap/html/2022-07/23/nw.D110000renmrb_20220723_1-08.htm"
       }
