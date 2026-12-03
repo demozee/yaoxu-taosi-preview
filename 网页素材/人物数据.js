@@ -6,20 +6,29 @@ window.characterSettings = [
     "bio": "禾用织带、丝结和骨珠留下工人的旧名。在皇城台下，她把昧的手带到自己腕内的旧疤，让他认出眼前的人。",
     "images": [
       {
+        "id": "scene",
+        "src": "人物图集/禾/scene-wide-v2.webp",
+        "width": 1664,
+        "height": 936,
+        "label": "暗槽辨腕",
+        "alt": "禾在暗槽出口把昧的手引到左腕旧烫疤上，让他凭触觉认出自己。"
+      },
+      {
         "id": "portrait",
-        "src": "人物图集/禾/portrait.png",
+        "src": "人物图集/禾/portrait-v2.webp",
         "width": 1024,
         "height": 1536,
         "label": "全身定妆图",
-        "alt": "禾的黑底全身定妆图"
+        "alt": "禾身穿窄袖葛衣和褐色围腰，露出左腕旧疤",
+        "caption": "全身定妆"
       },
       {
-        "id": "scene",
-        "src": "人物图集/禾/scene.png",
-        "width": 1024,
-        "height": 1536,
-        "label": "暗槽重逢图",
-        "alt": "禾蹲在石砌暗槽口，引导昧摸到她左腕的旧烫痕"
+        "id": "bust",
+        "src": "人物图集/禾/bust.webp",
+        "width": 1122,
+        "height": 1402,
+        "label": "半身像",
+        "alt": "禾的黑底半身像"
       }
     ],
     "props": [
@@ -86,7 +95,7 @@ window.characterSettings = [
       },
       {
         "title": "场景与原文",
-        "text": "第二十五章《皇城台下》。石砌通道与盛水用器按场景设计。骨口簧参照皇城台出土窄片式骨簧。",
+        "text": "第二十五章《皇城台下》。禾把昧从湿槽里拉上来，让他再摸一次从腕内绕到小指根的旧烫疤。画面以潮湿出口和手的接触交代这次辨认。",
         "label": "孙周勇《石峁遗址出土口簧研究》",
         "href": "https://www.sohu.com/a/379571609_199807"
       }
@@ -99,20 +108,29 @@ window.characterSettings = [
     "bio": "夔教昧听历、击磬和复唱。他把行路藏在错节的歌里，到了成城礼，仍抱着那面老土鼓。",
     "images": [
       {
+        "id": "scene",
+        "src": "人物图集/夔/scene-wide-v2.webp",
+        "width": 1664,
+        "height": 936,
+        "label": "错节传歌",
+        "alt": "夜里夔在侧歌房靠近接声陶管低声唱出半段历歌，手边是旧土鼓。"
+      },
+      {
         "id": "portrait",
-        "src": "人物图集/夔/portrait.png",
+        "src": "人物图集/夔/portrait-v2.webp",
         "width": 1024,
         "height": 1536,
         "label": "全身定妆图",
-        "alt": "夔的黑底全身定妆图"
+        "alt": "夔穿陶寺乐师的素衣，手持歌板和木槌",
+        "caption": "全身定妆"
       },
       {
-        "id": "scene",
-        "src": "人物图集/夔/scene.png",
-        "width": 1024,
-        "height": 1536,
-        "label": "歌房续唱图",
-        "alt": "夔在石砌歌房内续唱，身边放着老土鼓、歌板和陶管"
+        "id": "bust",
+        "src": "人物图集/夔/bust.webp",
+        "width": 1122,
+        "height": 1402,
+        "label": "半身像",
+        "alt": "夔的黑底半身像"
       }
     ],
     "props": [
@@ -171,7 +189,7 @@ window.characterSettings = [
       },
       {
         "title": "场景与原文",
-        "text": "场景取第二十四章《夔的第二首歌》。歌板与接声陶管按故事场面设计，握姿和拍点依演奏动作调整。",
+        "text": "第二十四章《夔的第二首歌》。夜里夔与厝各唱半段，错节合起来成了路径。夔一侧的歌房与接声陶管是美术设定。",
         "label": "陶寺遗址与礼乐器",
         "href": "https://paper.people.com.cn/rmrbwap/html/2022-07/23/nw.D110000renmrb_20220723_1-08.htm"
       }
@@ -184,20 +202,29 @@ window.characterSettings = [
     "bio": "皋陶查案时让人把鞋、粉和磨损一件件摆开。在东门案中，他脱下自己的鞋，亲自走了一遍。",
     "images": [
       {
+        "id": "scene",
+        "src": "人物图集/皋陶/scene-wide-v2.webp",
+        "width": 1664,
+        "height": 936,
+        "label": "脱履验足印",
+        "alt": "皋陶脱下软履，赤脚踩过石室地面上的干灰，留下供复验的足印。"
+      },
+      {
         "id": "portrait",
-        "src": "人物图集/皋陶/portrait.png",
+        "src": "人物图集/皋陶/portrait-v2.webp",
         "width": 1024,
         "height": 1536,
         "label": "全身定妆图",
-        "alt": "皋陶的黑底全身定妆图"
+        "alt": "皋陶在黑底设定中扶住素木杖，身着便于行路的粗织衣",
+        "caption": "全身定妆"
       },
       {
-        "id": "scene",
-        "src": "人物图集/皋陶/scene.png",
-        "width": 1024,
-        "height": 1536,
-        "label": "干灰复验图",
-        "alt": "皋陶在石砌屋内赤脚复走，低头核对干灰上的印痕"
+        "id": "bust",
+        "src": "人物图集/皋陶/bust.webp",
+        "width": 1122,
+        "height": 1402,
+        "label": "半身像",
+        "alt": "皋陶的黑底半身像"
       }
     ],
     "props": [
@@ -256,7 +283,7 @@ window.characterSettings = [
       },
       {
         "title": "场景与原文",
-        "text": "场景取第十七章《皋陶三勘》。皋陶作士见于《尚书·舜典》，复验的过程按原稿处理。",
+        "text": "第十七章《皋陶三勘》。皋陶脱履，先走过干灰，再踏入另撒的药粉，用亲自踩出的印迹辨别人为伪造的足印。",
         "label": "《尚书·舜典》",
         "href": "https://www.shicihui.com/book/shangshu1/71049"
       }
@@ -738,73 +765,73 @@ window.characterPoses = {
   "mei": [
     {
       "id": "pose-1",
-      "src": "人物图集/昧/pose-1.png",
+      "src": "人物图集/昧/pose-1-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "探杖试步",
-      "alt": "昧轻合双眼，重心在后脚，以轻木探路杖向前试探，空手抬起辨位。"
+      "alt": "昧轻合双眼，向前伸探路杖，后脚承重，空手抬起辨位。"
     },
     {
       "id": "pose-2",
-      "src": "人物图集/昧/pose-2.png",
+      "src": "人物图集/昧/pose-2-face-v2.webp",
       "width": 1024,
       "height": 1536,
-      "label": "陶寺新葛祭服",
-      "alt": "昧轻合双眼，身穿新葛祭服，跪坐侧耳。"
+      "label": "候时触土",
+      "alt": "昧穿新葛祭服跪在旧苇席上，一手贴地感知土温，另一手执小磬槌。"
     }
   ],
   "he": [
     {
       "id": "pose-1",
-      "src": "人物图集/禾/pose-1.png",
+      "src": "人物图集/禾/pose-1-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "低身系结",
-      "alt": "禾半跪，低头在一截纤维绳上系双回结。"
+      "alt": "禾跪坐低头，用双手把短绳系成记事的双回结。"
     },
     {
       "id": "pose-2",
-      "src": "人物图集/禾/pose-2.png",
+      "src": "人物图集/禾/pose-2-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "涉水后起身",
-      "alt": "禾涉水后半蹲起身，一手拢住围腰，下摆留着水痕。"
+      "alt": "禾一脚踩实，拢住湿透的围腰下摆，从涉水的低姿态起身。"
     }
   ],
   "kui": [
     {
       "id": "pose-1",
-      "src": "人物图集/夔/pose-1.png",
+      "src": "人物图集/夔/pose-1-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "坐地试鼓",
-      "alt": "夔坐地，扶住旧土鼓，用指腹试探鼓面。"
+      "alt": "夔坐地扶住旧土鼓，用指腹试探绷紧的鼓面。"
     },
     {
       "id": "pose-2",
-      "src": "人物图集/夔/pose-2.png",
+      "src": "人物图集/夔/pose-2-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "成城礼前",
-      "alt": "夔双臂托鼓，身着收去装饰的礼前衣，腕间露出旧红痕。"
+      "alt": "夔双臂在鼓腹与鼓颈处承重，抱着旧土鼓站稳。"
     }
   ],
   "gaotao": [
     {
       "id": "pose-1",
-      "src": "人物图集/皋陶/pose-1.png",
+      "src": "人物图集/皋陶/pose-1-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "行路立杖",
-      "alt": "皋陶披短肩衣，扶重杖迈步。"
+      "alt": "皋陶用素木杖先落地，扶杖迈步，短肩衣随步子略起。"
     },
     {
       "id": "pose-2",
-      "src": "人物图集/皋陶/pose-2.png",
+      "src": "人物图集/皋陶/pose-2-face-v2.webp",
       "width": 1024,
       "height": 1536,
       "label": "脱履复步",
-      "alt": "皋陶脱履垂目，一手拎鞋，赤足落步复验。"
+      "alt": "皋陶一手拎软履，赤足向前落步，低头看自己踩出的印迹。"
     }
   ],
   "tingjian": [
