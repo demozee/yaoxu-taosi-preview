@@ -552,11 +552,11 @@ window.characterSettings = [
     "images": [
       {
         "id": "scene",
-        "src": "人物图集/隗王/scene-wide.webp",
+        "src": "人物图集/隗王/scene-wide-v2.webp",
         "width": 1664,
         "height": 936,
         "label": "成城登台图",
-        "alt": "隗王在石峁皇城台前站定，胸前佩戴一枚小型镂空玉佩"
+        "alt": "隗王摘下羽冠，佩戴小型镂空玉佩，站在石峁成城礼高台上，望向台下的各部使者"
       },
       {
         "id": "portrait",
